@@ -8,9 +8,9 @@ Diese aus den Interviews werden die Kernaussagen als Intro verwendete (Slider).
 Intro besteht aus fullscreen Bild von der entsprechende Person. darüber flackert das Statement, was als Einstieg in die Seite dient. Wenn der Nutzer auf ein Statement klickt, scrollt die Seite zum Entsprechenden Interview.
 
 
------
+----
 Intro Slider
------
+----
 
 1. Erstes Interview
 
