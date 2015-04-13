@@ -4,8 +4,9 @@
 * Wo kommen die Daten her?
 * Wie kann Open Data der Wirtschaft helfen(HHL)?
 * Wie können Offen Daten der Stadt helfen Geld zu sparen? (jemand von der Stadt Leipzig[oder einer anderen])
-* Kann ich mitmachen?
-* Was für Daten kann ich jetzt schon Nutzen?
+* Kann ich mitmachen? (OKFN)
+* Was für Daten kann ich jetzt schon Nutzen?(OKLab Leipzig)
+*  
 
 Leuchttürme:
 * https://developer.jcdecaux.com
